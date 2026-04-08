@@ -72,7 +72,7 @@ test/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/smart_task_manager.git
+git clone https://github.com/Yahyahudu/Smart-Task-Manager.git
 cd smart_task_manager
 ```
 
